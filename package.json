@@ -1,0 +1,51 @@
+{
+  "name": "@shantur/opencode-gemini-auth",
+  "version": "0.0.1",
+  "description": "OAuth authentication plugin for Google Gemini CLI in OpenCode",
+  "main": "./index.mjs",
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "gemini",
+    "google",
+    "oauth",
+    "authentication",
+    "ai",
+    "plugin",
+    "gemini-cli",
+    "cloud-code-assist"
+  ],
+  "author": "@shantur",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shantur/opencode-gemini-auth"
+  },
+  "bugs": {
+    "url": "https://github.com/shantur/opencode-gemini-auth/issues"
+  },
+  "homepage": "https://github.com/shantur/opencode-gemini-auth#readme",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^0.4.45"
+  },
+  "dependencies": {
+    "@openauthjs/openauth": "^0.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "prepublishOnly": "echo 'Ready to publish @shantur/opencode-gemini-auth'"
+  }
+}
