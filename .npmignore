@@ -1,0 +1,20 @@
+# Source directories from other projects
+CLIProxyAPI/
+gemini-cli/
+opencode/
+
+# Lock files from other package managers
+bun.lock
+package-lock.json
+
+# Git
+.git/
+.gitignore
+
+# Development files
+*.log
+.DS_Store
+node_modules/
+
+# Keep only the essentials
+# index.mjs, README.md, LICENSE, and package.json will be included
