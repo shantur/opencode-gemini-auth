@@ -437,6 +437,9 @@ export async function GeminiCLIOAuthPlugin({ client }) {
                     const transformedLines = responseText.split('\n').map(line => {
                       if (line.startsWith('data: ')) {
                         const data = line.substring(6);
+                        if (!data.trim()) {
+                          return '';
+                        }
                         if (data && data !== '[DONE]') {
                           try {
                             const parsed = JSON.parse(data);
